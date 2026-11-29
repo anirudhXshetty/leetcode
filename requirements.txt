@@ -1,2 +1,2 @@
-black==24.3.0
-Requests==2.32.0
+black==26.10.1
+Requests==2.33.0
